@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Image Gallery</title>
+  <link rel="stylesheet" href="7th.css">
+</head>
+<body>
+
+  <h2>PHOTOS</h2>
+
+  <div class="gallery">
+    <img src="https://plus.unsplash.com/premium_photo-1668130718429-7abf7b186f2f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8eW91dHViZSUyMHRodW1ibmFpbHxlbnwwfHwwfHx8MA%3D%3D.jpg" alt="Image 1" onclick="enlargeImage(this)">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrg3LAq33DXl14oIlCFMqoy4ZNCZfiUCJ7Uw&s.jpg" alt="Image 2" onclick="enlargeImage(this)">
+    <img src="https://toppng.com/uploads/preview/thumbnail-effect-black-background-11563878126yeteaqc0qb.jpg" alt="Image 3" onclick="enlargeImage(this)">
+  </div>
+
+  <div id="overlay" class="overlay" onclick="closeImage()">
+    <img id="overlayImg" src="" alt="Enlarged Image">
+  </div>
+
+  <script src="7th.js"></script>
+</body>
+</html>

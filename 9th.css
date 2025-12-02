@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color:pink;
+  color:grey;
+}
+
+header {
+  background-color: red;
+  color:blue;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color:blueviolet;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color:skyblue;
+}
+
+
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color:purple;
+}
+
+section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+section ul li {
+  padding: 8px 0;
+  font-size: 1.1rem;
+}
+.cta-section {
+  background-color:yellow;
+  text-align: center;
+}
+
+footer {
+  background-color: #472626;
+  color:yellowgreen;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer a {
+  color: #aa7caf;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
